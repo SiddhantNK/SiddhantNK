@@ -20,10 +20,9 @@
 
 <h3 align="center">✦ JEDI ARCHIVES ✦</h3>
 
-- 🛰️ Built 
-- ⚔️ ABOUT_LINE_2
-- 🌌 ABOUT_LINE_3
-
+- 🛰️ Exploring blockchain and cybersecurity, one secure system at a time
+- ⚔️ Building with IoT, embedded systems and AI/ML
+- 🌌 Curious about VR/AR and the worlds it can create
 ---
 
 <!-- TECHNOLOGIES -->
