@@ -7,7 +7,7 @@
 
 <h1 align="center">Full Stack & Game Developer</h1>
 <p align="center">Building Meaningful Projects and Simplifying Tech for Everyone</p>
----
+
 
 <h3 align="center">✦ ABOUT ME ✦</h3>
 
