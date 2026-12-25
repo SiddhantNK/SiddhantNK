@@ -16,14 +16,14 @@
 ABOUT ME --> -->
 
 <!-- <!-- -->
-<h3 align="center">✦ Ways of a Jedi✦</h3>
+<h3 align="center">✦ ABOUT ME ✦</h3>
 
 - 🛰️ Exploring blockchain and cybersecurity
 - ⚔️ Building with IoT, embedded systems and AI/ML
 - 🌌 Curious about VR/AR and the worlds it can create
 
 
----
+<!-- --- -->
 
 <!-- TECHNOLOGIES -->
 
@@ -43,7 +43,7 @@ ABOUT ME --> -->
 
 <!-- PROJECTS -->
 
-<h3 align="center">✦Projects ✦</h3>
+<h3 align="center">✦ PROJECTS ✦</h3>
 
 <table align="center">
   <tr>
@@ -103,5 +103,5 @@ ABOUT ME --> -->
 -->
 
 <p align="left">
-  <sub> Traveling slowly into deep space 🛰️ </sub>
+  <sub> Absorbing knowledge..... </sub>
 </p>
