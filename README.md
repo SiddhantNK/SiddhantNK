@@ -1,5 +1,5 @@
 
-<!-- GALACTIC PROFILE -->
+
 
 <p align="center">
   <img src="assets/header.svg" width="100%" alt=""/>
@@ -7,15 +7,11 @@
 
 <h1 align="center">Full Stack & Game Developer </h1>
 
-<p align="center">
   Building Meaningful Projects and Simplifying Tech for Everyone
-</p>
+
 
 ---
-<!-- 
-ABOUT ME --> -->
 
-<!-- <!-- -->
 <h3 align="center">✦ ABOUT ME ✦</h3>
 
 - 🛰️ Exploring blockchain and cybersecurity
@@ -23,25 +19,11 @@ ABOUT ME --> -->
 - 🌌 Curious about VR/AR and the worlds it can create
 
 
-<!-- --- -->
 
-<!-- TECHNOLOGIES -->
-
-<!--
-<h3 align="center">✦ THE ARSENAL ✦</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/TECH_1-000000?style=for-the-badge&logo=LOGO_1&logoColor=FFE81F"/>
-  <img src="https://img.shields.io/badge/TECH_2-000000?style=for-the-badge&logo=LOGO_2&logoColor=FFE81F"/>
-  <img src="https://img.shields.io/badge/TECH_3-000000?style=for-the-badge&logo=LOGO_3&logoColor=FFE81F"/>
-  <img src="https://img.shields.io/badge/TECH_4-000000?style=for-the-badge&logo=LOGO_4&logoColor=FFE81F"/>
-</p>
-
--->
 
 ---
 
-<!-- PROJECTS -->
+
 
 <h3 align="center">✦ PROJECTS ✦</h3>
 
@@ -66,19 +48,6 @@ ABOUT ME --> -->
 
 ---
 
-<!-- CONTRIBUTION GRAPH -->
-
-<!-- <h3 align="center">✦ HYPERSPACE LOG ✦</h3>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SiddhantNK&bg_color=000000&color=FFE81F&line=FFE81F&point=FFFFFF&area=true&area_color=FFE81F&hide_border=true" width="100%" alt="Contribution graph"/>
-</p> -->
-
-<!-- --- -->
-
-<!-- GITHUB STATISTICS --> -->
-
-
 <h3 align="center">✦ ACTIVITY GRAPH ✦</h3>
 
 <p align="center">
@@ -87,21 +56,6 @@ ABOUT ME --> -->
 </p>
 
 
-<!-- --- -->
-
-<!-- SOCIAL LINKS -->
-
-<!--
-<h3 align="center">✦ ESTABLISH CONNECTION ✦</h3>
-
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">LinkedIn</a> ·
-  <a href="YOUR_PORTFOLIO_URL">Portfolio</a> ·
-  <a href="YOUR_EMAIL">Email</a>
-</p>
-
--->
-
-<p align="left">
-  <sub> Absorbing knowledge..... </sub>
+  <sub> ^_^ </sub>
 </p>
