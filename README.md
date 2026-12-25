@@ -5,18 +5,18 @@
   <img src="assets/header.svg" width="100%" alt=""/>
 </p>
 
-<h1 align="center">SID</h1>
+<h1 align="center">Full Stack & Game Developer </h1>
 
 <p align="center">
   Building Meaningful Projects and Simplifying Tech for Everyone
 </p>
 
 ---
-
-ABOUT ME -->
+<!-- 
+ABOUT ME --> -->
 
 <!-- <!-- -->
-<h3 align="center">✦ JEDI ARCHIVES ✦</h3>
+<h3 align="center">✦ Ways of a Jedi✦</h3>
 
 - 🛰️ Exploring blockchain and cybersecurity
 - ⚔️ Building with IoT, embedded systems and AI/ML
@@ -43,7 +43,7 @@ ABOUT ME -->
 
 <!-- PROJECTS -->
 
-<h3 align="center">✦ MISSIONS ✦</h3>
+<h3 align="center">✦Projects ✦</h3>
 
 <table align="center">
   <tr>
@@ -68,18 +68,18 @@ ABOUT ME -->
 
 <!-- CONTRIBUTION GRAPH -->
 
-<h3 align="center">✦ HYPERSPACE LOG ✦</h3>
+<!-- <h3 align="center">✦ HYPERSPACE LOG ✦</h3>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=SiddhantNK&bg_color=000000&color=FFE81F&line=FFE81F&point=FFFFFF&area=true&area_color=FFE81F&hide_border=true" width="100%" alt="Contribution graph"/>
-</p>
+</p> -->
 
----
+<!-- --- -->
 
-GITHUB STATISTICS -->
+<!-- GITHUB STATISTICS --> -->
 
 
-<h3 align="center">✦ HOLONET ACTIVITY ✦</h3>
+<h3 align="center">✦ ACTIVITY GRAPH ✦</h3>
 
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=SiddhantNK&show_icons=true&bg_color=000000&title_color=FFE81F&text_color=FFFFFF&icon_color=FFE81F&hide_border=true" height="170"/>
@@ -87,7 +87,7 @@ GITHUB STATISTICS -->
 </p>
 
 
----
+<!-- --- -->
 
 <!-- SOCIAL LINKS -->
 
@@ -102,6 +102,6 @@ GITHUB STATISTICS -->
 
 -->
 
-<p align="center">
-  <sub>✦ Traveling slowly into deep space 🛰️ ✦</sub>
+<p align="left">
+  <sub> Traveling slowly into deep space 🛰️ </sub>
 </p>
