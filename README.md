@@ -13,16 +13,15 @@
 
 ---
 
-<!-- ABOUT ME -->
+ABOUT ME -->
 
-<!--
+<!-- <!-- -->
 <h3 align="center">✦ JEDI ARCHIVES ✦</h3>
 
 - 🛰️ Exploring blockchain and cybersecurity
 - ⚔️ Building with IoT, embedded systems and AI/ML
 - 🌌 Curious about VR/AR and the worlds it can create
 
--->
 
 ---
 
@@ -77,9 +76,9 @@
 
 ---
 
-<!-- GITHUB STATISTICS -->
+GITHUB STATISTICS -->
 
-<!--
+
 <h3 align="center">✦ HOLONET ACTIVITY ✦</h3>
 
 <p align="center">
@@ -87,7 +86,6 @@
   <img src="https://streak-stats.demolab.com?user=SiddhantNK&background=000000&ring=FFE81F&fire=FFE81F&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFE81F&sideLabels=FFE81F&dates=AAAAAA&hide_border=true" height="170"/>
 </p>
 
--->
 
 ---
 
@@ -105,5 +103,5 @@
 -->
 
 <p align="center">
-  <sub>✦ Traveling into deep space ✦</sub>
+  <sub>✦ Traveling slowly into deep space 🛰️ ✦</sub>
 </p>
