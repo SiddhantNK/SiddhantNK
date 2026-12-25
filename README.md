@@ -5,7 +5,7 @@
   <img src="assets/header.svg" width="100%" alt=""/>
 </p>
 
-<h1 align="center">Full Stack & Game Developer</h1>
+<h1 align="center">Full Stack Developer</h1>
 <p align="center">Building Meaningful Projects and Simplifying Tech for Everyone</p>
 
 
