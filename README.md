@@ -6,7 +6,7 @@
 </p>
 
 <h1 align="center">Full Stack Developer</h1>
-<p align="center">Building Meaningful Projects and Simplifying Tech for Everyone</p>
+<p align="center">Building Meaningful Projects One at a time </p>
 
 
 <h3 align="center">✦ ABOUT ME ✦</h3>
@@ -38,7 +38,7 @@
         <b>VOIDLINE</b>
       </a>
       <br/><br/>
-      A multiplayer space-survival game. Contributed through the `sid` development branch.
+     A fast-paced multiplayer space-survival game featuring real-time combat, asteroid mining, ship upgrades, and explosive chain-reaction events.
     </td>
   </tr>
 </table>
@@ -53,6 +53,6 @@
 </p>
 
 
-<p align="center">
+<p align="left">
   <sub> ^_^ </sub>
 </p>
